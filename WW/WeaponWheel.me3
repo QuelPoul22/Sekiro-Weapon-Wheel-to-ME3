@@ -1,0 +1,7 @@
+profileVersion = "v1"
+
+[[supports]]
+game = "sekiro"
+
+[[natives]]
+path = 'C:\Users\MLSeven\Desktop\WW\WeaponWheel.dll'
